@@ -35,4 +35,4 @@ SELECT DISTINCT o.product_name
 FROM test.ORDERS o
          INNER JOIN test.CUSTOMERS c
                     ON o.customer_id = c.id
-WHERE LOWER(c.name) = 'sveta';
+WHERE LOWER(c.name) = 'alexey';
